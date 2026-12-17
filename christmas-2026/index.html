@@ -26,10 +26,27 @@
   .preview{background:var(--sun);color:#3a2c00;text-align:center;font-weight:600;font-size:14px;padding:9px 16px}
 
   header.brand{background:var(--white);border-bottom:1px solid var(--line)}
-  header.brand .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-  header.brand .vl{height:40px;width:auto}
-  header.brand .anvil{height:34px;width:auto}
-  header.brand .x{color:var(--muted);font-weight:600}
+  header.brand .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+  header.brand .vl{height:74px;width:auto}
+  header.brand .partner{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:500;white-space:nowrap}
+  header.brand .anvil{height:20px;width:auto}
+
+  details.more{background:var(--white);border:1px solid var(--line);border-radius:14px;margin:14px 0;overflow:hidden}
+  details.more summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;color:var(--navy-deep);font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  details.more summary::-webkit-details-marker{display:none}
+  details.more summary::after{content:"+";font-size:24px;font-weight:600;color:var(--navy);line-height:1}
+  details.more[open] summary::after{content:"–"}
+  details.more summary small{display:block;font-weight:400;color:var(--muted);font-size:14.5px;margin-top:2px}
+  details.more .body{padding:0 22px 22px;color:var(--ink)}
+  details.more .body h5{margin:16px 0 6px;font-size:15px;color:var(--navy-deep)}
+  details.more .body ol,details.more .body ul{margin:6px 0;padding-left:22px}
+  .country-search{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;margin:4px 0 14px}
+  .country-list{columns:3 180px;column-gap:24px;margin:0;padding:0;list-style:none;max-height:340px;overflow:auto}
+  .country-list li{padding:3px 0;break-inside:avoid}
+  .packages{background:var(--white);border:1.5px dashed #d9b52c;border-radius:16px;padding:26px;margin:28px 0 8px;text-align:center}
+  .packages h3{margin:0 0 6px;color:var(--navy-deep)}
+  .packages p{margin:0 0 14px;color:var(--muted)}
+  .highlight-free{display:inline-block;background:var(--sun);color:#2a2000;font-weight:800;border-radius:8px;padding:2px 10px}
 
   .hero{position:relative;color:var(--white);min-height:540px;display:flex;align-items:flex-end;
     background:linear-gradient(90deg,rgba(8,43,79,.92) 0%,rgba(8,43,79,.72) 42%,rgba(8,43,79,.05) 75%),
@@ -134,7 +151,7 @@
     .offer{grid-template-columns:1fr;text-align:center}
     .offer img{margin:0 auto;width:120px}
     .form-shell{padding:24px 16px;border-radius:16px}
-    header.brand .vl{height:28px} header.brand .anvil{height:26px}
+    header.brand .vl{height:48px} header.brand .anvil{height:16px} header.brand .partner{font-size:10.5px;flex-direction:column;align-items:flex-end;gap:3px}
     .total{flex-direction:column;align-items:flex-start}
   }
 </style>
@@ -146,16 +163,15 @@
 <header class="brand">
   <div class="wrap">
     <img class="vl" src="vanlifers-logo.png" alt="VanLifers — Designed by VanLifers, for VanLifers.">
-    <span class="x">×</span>
-    <img class="anvil" src="../images/VanLifers_Website_Review_img01.svg" alt="Anvil Mobile">
+    <span class="partner">in partnership with <img class="anvil" src="../images/VanLifers_Website_Review_img01.svg" alt="Anvil Mobile"></span>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
     <span class="kicker"><span class="dot"></span>Christmas 2026 Competition</span>
-    <h1>Win a free <em>TravelBuddy</em> SIM or eSIM</h1>
-    <p class="lead">Tell us about your van and your travels for the chance to stay connected wherever the road takes you — on EE, O2, Vodafone and Three, with one SIM.</p>
+    <h1>Win a free <em>TravelBuddy</em> SIM or eSIM — with free data</h1>
+    <p class="lead">One multi-network SIM that works on every UK network and in 139 countries, including the whole EU. No subscription. Free data already loaded. Tell us about your van and your travels for the chance to win one.</p>
     <div class="cta-row">
       <a class="btn btn-sun" href="#apply">Apply now</a>
       <a class="btn btn-ghost" href="#prizes">See what you can win</a>
@@ -168,19 +184,21 @@
   <div class="wrap">
     <p class="eyebrow">What's on offer</p>
     <h2>One free prize. One exclusive offer.</h2>
-    <p class="intro">Every selected winner receives a free TravelBuddy SIM or eSIM. Winners will also be exclusively offered the chance to buy the TravelBuddy 4G MiFi at a heavily discounted price, with a free accessory pack.</p>
+    <p class="intro">Every selected winner receives a free TravelBuddy multi-network SIM or eSIM, with free data already on it. Winners will also be exclusively offered the chance to buy the TravelBuddy 4G MiFi at a heavily discounted price, with a free accessory pack.</p>
 
     <div class="prizes">
       <div class="card prize">
         <span class="tag tag-free">The prize — free</span>
-        <h3>TravelBuddy SIM or eSIM</h3>
+        <h3>TravelBuddy multi-network SIM or eSIM — with free data</h3>
         <div class="simchip" aria-hidden="true"></div>
-        <p>One multi-network SIM for your phone, router or MiFi. Choose a physical SIM card or an eSIM when you apply.</p>
+        <p>This isn't just a SIM card you then have to pay to use. It comes with free data already loaded, ready to go. Use it up and you're done — or keep it and top up only when you want to.</p>
         <ul class="checks">
-          <li>Uses EE, O2, Vodafone and Three</li>
-          <li>Pay as you go — no contract</li>
-          <li>Free to every selected winner</li>
-          <li>Starter data: <span class="tbc" style="color:#6b5300">to be confirmed</span></li>
+          <li>Free data included: <span class="tbc" style="color:#6b5300">amount to be confirmed</span></li>
+          <li>Works on every UK network — EE, O2, Vodafone and Three</li>
+          <li>Works in 139 countries, including the whole EU</li>
+          <li>No subscription — buy data as and when you need it</li>
+          <li>Free online account, still accessible even when your data has run out</li>
+          <li>Physical SIM or eSIM — your choice</li>
         </ul>
       </div>
 
@@ -192,7 +210,7 @@
             <h3 style="margin-top:10px">TravelBuddy 4G MiFi + free accessory pack</h3>
             <div class="lines">
               <div class="line">
-                <span class="name">TravelBuddy 4G MiFi<small>Currently £34.99 on Amazon</small></span>
+                <span class="name">TravelBuddy 4G MiFi<small>Comes with a TravelBuddy SIM and <span class="tbc">1GB / 2GB — to be confirmed</span> of free data. Currently £34.99 on Amazon.</small></span>
                 <span class="price"><span class="was">£34.99</span><span class="now">£19.99</span></span>
               </div>
               <div class="line">
@@ -215,16 +233,60 @@
 <section class="alt" id="travelbuddy">
   <div class="wrap">
     <p class="eyebrow">About TravelBuddy</p>
-    <h2>One SIM. Four UK networks.</h2>
-    <p class="intro">TravelBuddy is a multi-network pay-as-you-go SIM from Anvil Mobile, built for people on the move who can't rely on a single network.</p>
+    <h2>One SIM. Every UK network. 139 countries.</h2>
+    <p class="intro">TravelBuddy is a multi-network SIM from Anvil Mobile, built for people on the move who can't rely on a single network — at home or abroad.</p>
     <div class="facts">
-      <div class="fact"><div class="k">Networks</div><div class="v">EE, O2, Vodafone &amp; Three</div></div>
-      <div class="fact"><div class="k">Contract</div><div class="v">None — pay as you go</div></div>
+      <div class="fact"><div class="k">UK networks</div><div class="v">All four — EE, O2, Vodafone &amp; Three</div></div>
+      <div class="fact"><div class="k">Abroad</div><div class="v">139 countries, including the whole EU</div></div>
+      <div class="fact"><div class="k">Subscription</div><div class="v">None — buy data as and when you need it</div></div>
+      <div class="fact"><div class="k">Your account</div><div class="v">Free, and still accessible with no data left</div></div>
       <div class="fact"><div class="k">Available as</div><div class="v">Physical SIM or eSIM</div></div>
-      <div class="fact"><div class="k">Starter data</div><div class="v"><span class="tbc">To be confirmed</span></div></div>
-      <div class="fact"><div class="k">Top-up prices</div><div class="v"><span class="tbc">To be confirmed</span></div></div>
-      <div class="fact"><div class="k">Use outside the UK</div><div class="v"><span class="tbc">To be confirmed</span></div></div>
+      <div class="fact"><div class="k">Family eSIMs</div><div class="v">Up to <span class="tbc">5 or 6 — to be confirmed</span> extra per account</div></div>
     </div>
+
+    <div class="packages">
+      <h3>Data packages and prices</h3>
+      <p>UK and international data bundles, prices and validity.</p>
+      <span class="tbc">To be supplied by Anvil Mobile</span>
+    </div>
+
+    <details class="more">
+      <summary><span>See all 139 countries<small>Search the full list of countries where TravelBuddy works</small></span></summary>
+      <div class="body">
+        <input class="country-search" id="countrySearch" type="search" placeholder="Type a country, e.g. France" aria-label="Search countries">
+        <ul class="country-list" id="countryList"></ul>
+        <p id="countryEmpty" class="small"></p>
+      </div>
+    </details>
+
+    <details class="more">
+      <summary><span>Family eSIMs — one account for the whole family<small>Share data with family members' phones and devices</small></span></summary>
+      <div class="body">
+        <p>Every TravelBuddy account can create up to <span class="tbc">5 or 6 — to be confirmed</span> extra eSIMs. Your account stays the master account: hand the extra eSIMs out to family members with eSIM-capable phones, tablets or other devices, give each one a data allowance, and switch them on or off as you need.</p>
+        <p>So if the whole family is travelling, everyone can be online on their own device, from one account that you control.</p>
+        <p class="small">Full details, including allowances and controls: <span class="tbc">to be confirmed by Anvil Mobile</span></p>
+      </div>
+    </details>
+
+    <details class="more">
+      <summary><span>Make and receive calls abroad with Wi-Fi Calling<small>No need to buy a separate SIM for your phone in every country you visit</small></span></summary>
+      <div class="body">
+        <p>Most modern phones can make and receive ordinary calls and texts over Wi-Fi instead of the mobile network. That means while your TravelBuddy router or MiFi gives you Wi-Fi in the van, your own phone — with its normal SIM and number — can use that Wi-Fi to make and take calls, wherever you are. No local SIM, and no being tied to a separate device to make a call.</p>
+        <h5>iPhone</h5>
+        <ol>
+          <li>Open <strong>Settings</strong>, then <strong>Phone</strong> (on newer iPhones: <strong>Settings → Apps → Phone</strong>).</li>
+          <li>Tap <strong>Wi-Fi Calling</strong> and turn on <strong>Wi-Fi Calling on This iPhone</strong>.</li>
+          <li>Connect to your van's Wi-Fi. "Wi-Fi" appears next to your network name at the top of the screen when it's working.</li>
+        </ol>
+        <h5>Android (including Samsung)</h5>
+        <ol>
+          <li>Open the <strong>Phone</strong> app and tap the <strong>⋮</strong> menu, then <strong>Settings</strong>.</li>
+          <li>Look for <strong>Wi-Fi calling</strong> (sometimes under <strong>Calls</strong> or <strong>Call settings</strong>) and turn it on.</li>
+          <li>Connect to your van's Wi-Fi. A Wi-Fi calling icon shows in the status bar when it's active.</li>
+        </ol>
+        <p class="small">Wi-Fi Calling needs to be supported by your own mobile network and your phone. Most UK networks support it, but some don't allow it in every country, and call charges while abroad vary by network — check with your network before you travel.</p>
+      </div>
+    </details>
     <div class="links-row">
       <a class="btn btn-navy" href="../coverage-map/">Open the free coverage map</a>
       <a class="btn btn-outline" href="https://anvilmobile.com/solutions/vanlife-motorhomes" target="_blank" rel="noopener">Anvil Mobile VanLife page</a>
@@ -297,6 +359,20 @@
 </footer>
 
 <script>
+  // Country list: paste Anvil Mobile's 139 countries into this array once supplied.
+  var COUNTRIES = [];
+  (function(){
+    var list=document.getElementById('countryList'), search=document.getElementById('countrySearch'), empty=document.getElementById('countryEmpty');
+    function render(q){
+      q=(q||'').trim().toLowerCase();
+      if(!COUNTRIES.length){ list.innerHTML=''; empty.innerHTML='<span class="tbc">Full list of 139 countries to be supplied by Anvil Mobile</span>'; return; }
+      var hits=COUNTRIES.filter(function(c){return c.toLowerCase().indexOf(q)!==-1});
+      list.innerHTML=hits.map(function(c){return '<li>'+c+'</li>'}).join('');
+      empty.textContent=hits.length?'':'No match — that country may not be covered.';
+    }
+    search.addEventListener('input',function(){render(search.value)});
+    render('');
+  })();
   var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};
   if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
 </script>
