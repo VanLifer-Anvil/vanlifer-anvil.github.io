@@ -47,6 +47,16 @@
   .zone.eu{background:#e6f0fa;color:#0b3d6e}
   .zone.g{background:#eef6ec;color:#23621f}
   .zone-key{font-size:14px;color:var(--muted);margin:0 0 10px}
+  .packages-wrap{margin:28px 0 8px}
+  .pk-title{text-align:center;color:var(--navy-deep);margin:0 0 16px}
+  .pk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .pk{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .pk-zone{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+  .pk-zone.eu{background:#e6f0fa;color:#0b3d6e}.pk-zone.g{background:#eef6ec;color:#23621f}
+  .pk-data{font-size:30px;font-weight:800;color:var(--navy-deep);line-height:1.1}
+  .pk-price{font-size:22px;font-weight:700;color:var(--green);margin:4px 0}
+  .pk-meta{font-size:13px;color:var(--muted)}
+  @media (max-width:860px){.pk-grid{grid-template-columns:1fr 1fr}}
   .packages{background:var(--white);border:1.5px dashed #d9b52c;border-radius:16px;padding:26px;margin:28px 0 8px;text-align:center}
   .packages h3{margin:0 0 6px;color:var(--navy-deep)}
   .packages p{margin:0 0 14px;color:var(--muted)}
@@ -175,7 +185,7 @@
   <div class="wrap">
     <span class="kicker"><span class="dot"></span>Christmas 2026 Competition</span>
     <h1>Win a free <em>TravelBuddy</em> SIM or eSIM — with 2GB free data</h1>
-    <p class="lead">One multi-network SIM that works on every UK network and in 139 countries, including the whole EU. No subscription. 2GB of free data already loaded. 100 to be won. Tell us about your van and your travels for the chance to win one.</p>
+    <p class="lead">One multi-network SIM that works on every UK network and in 136 countries, including the whole EU. No subscription. 2GB of free data already loaded. 100 to be won. Tell us about your van and your travels for the chance to win one.</p>
     <div class="cta-row">
       <a class="btn btn-sun" href="#apply">Apply now</a>
       <a class="btn btn-ghost" href="#prizes">See what you can win</a>
@@ -199,7 +209,7 @@
         <ul class="checks">
           <li>2GB of free data included</li>
           <li>Works on every UK network — EE, O2, Vodafone and Three</li>
-          <li>Works in 139 countries, including the whole EU</li>
+          <li>Works in 136 countries, including the whole EU</li>
           <li>No subscription — buy data as and when you need it</li>
           <li>Free online account, still accessible even when your data has run out</li>
           <li>Physical SIM or eSIM — your choice</li>
@@ -237,27 +247,33 @@
 <section class="alt" id="travelbuddy">
   <div class="wrap">
     <p class="eyebrow">About TravelBuddy</p>
-    <h2>One SIM. Every UK network. 139 countries.</h2>
+    <h2>One SIM. Every UK network. 136 countries.</h2>
     <p class="intro">TravelBuddy is a multi-network SIM from Anvil Mobile, built for people on the move who can't rely on a single network — at home or abroad.</p>
     <div class="facts">
       <div class="fact"><div class="k">UK networks</div><div class="v">All four — EE, O2, Vodafone &amp; Three</div></div>
-      <div class="fact"><div class="k">Abroad</div><div class="v">139 countries, including the whole EU</div></div>
+      <div class="fact"><div class="k">Abroad</div><div class="v">136 countries, including the whole EU</div></div>
       <div class="fact"><div class="k">Subscription</div><div class="v">None — buy data as and when you need it</div></div>
       <div class="fact"><div class="k">Your account</div><div class="v">Free, and still accessible with no data left</div></div>
       <div class="fact"><div class="k">Available as</div><div class="v">Physical SIM or eSIM</div></div>
       <div class="fact"><div class="k">Family eSIMs</div><div class="v">Up to <span class="tbc">5 or 6 — to be confirmed</span> extra per account</div></div>
     </div>
 
-    <div class="packages">
-      <h3>Data packages and prices</h3>
-      <p>UK and international data bundles, prices and validity.</p>
-      <span class="tbc">To be supplied by Anvil Mobile</span>
+    <div class="packages-wrap">
+      <h3 class="pk-title">Data packages — top up only when you need to</h3>
+      <div class="pk-grid">
+        <div class="pk"><div class="pk-zone eu">UK + EU + Holiday Hotspots</div><div class="pk-data">3GB</div><div class="pk-price">£10</div><div class="pk-meta">30 days · 33 countries</div></div>
+        <div class="pk"><div class="pk-zone eu">UK + EU + Holiday Hotspots</div><div class="pk-data">10GB</div><div class="pk-price">£15</div><div class="pk-meta">30 days · 33 countries</div></div>
+        <div class="pk"><div class="pk-zone g">Global Traveller</div><div class="pk-data">5GB</div><div class="pk-price">£30</div><div class="pk-meta">30 days · 136 countries</div></div>
+        <div class="pk"><div class="pk-zone g">Global Traveller</div><div class="pk-data">10GB</div><div class="pk-price">£50</div><div class="pk-meta">30 days · 136 countries</div></div>
+      </div>
+      <p class="small" style="text-align:center">Instant activation. Buy online at topupmybuddy.co.uk — no subscription. Prices taken from the TravelBuddy top-up site on 25 December 2026.</p>
+      <p class="small" style="text-align:center">Roughly what 1GB gives you: about 16 hours of Google Maps, 200 Spotify songs, 45 minutes of Netflix at 720p, or 5 hours of web browsing (TravelBuddy's own estimates).</p>
     </div>
 
     <details class="more">
-      <summary><span>See all 139 countries<small>Search the full list — 36 in the UK + EU + Holiday Hotspots zone, plus the Global Traveller zone</small></span></summary>
+      <summary><span>See all 136 countries<small>Search the full list — 33 in the UK + EU + Holiday Hotspots zone, plus the Global Traveller zone</small></span></summary>
       <div class="body">
-        <p class="zone-key">TravelBuddy works in two zones: <span class="zone eu">UK + EU + Holiday Hotspots</span> (36 countries, including every EU country) and <span class="zone g">Global Traveller</span>, which covers all 139. Data prices for each zone: <span class="tbc">to be confirmed</span></p>
+        <p class="zone-key">TravelBuddy works in two zones: <span class="zone eu">UK + EU + Holiday Hotspots</span> (33 countries, including every EU country) and <span class="zone g">Global Traveller</span>, which covers all 136.</p>
         <input class="country-search" id="countrySearch" type="search" placeholder="Type a country, e.g. France" aria-label="Search countries">
         <ul class="country-list" id="countryList"></ul>
         <p id="countryEmpty" class="small"></p>
@@ -364,13 +380,13 @@
 </footer>
 
 <script>
-  // Country list: paste Anvil Mobile's 139 countries into this array once supplied.
-  var COUNTRIES = [["Afghanistan", "g"], ["Albania", "g"], ["Algeria", "g"], ["Andorra", "g"], ["Anguilla", "g"], ["Antigua and Barbuda", "g"], ["Argentina", "g"], ["Armenia", "g"], ["Australia", "g"], ["Austria", "eu"], ["Azerbaijan", "g"], ["Bahrain", "g"], ["Bangladesh", "g"], ["Barbados", "g"], ["Belarus", "g"], ["Belgium", "eu"], ["Benin", "g"], ["Bosnia and Herzegovina", "g"], ["Brazil", "g"], ["British Virgin Islands", "g"], ["Bulgaria", "eu"], ["Cambodia", "g"], ["Canada", "g"], ["Cayman Islands", "g"], ["Chad", "g"], ["Chile", "g"], ["China", "g"], ["Colombia", "g"], ["Congo (Democratic Republic)", "g"], ["Congo (Republic)", "g"], ["Costa Rica", "g"], ["Croatia", "eu"], ["Cyprus", "eu"], ["Czech Republic", "eu"], ["Denmark", "eu"], ["Dominica", "g"], ["Egypt", "eu"], ["El Salvador", "g"], ["Estonia", "eu"], ["Faroe Islands", "g"], ["Fiji", "g"], ["Finland", "eu"], ["France", "eu"], ["French Guiana", "g"], ["Gabon", "g"], ["Georgia", "g"], ["Germany", "eu"], ["Ghana", "g"], ["Gibraltar", "g"], ["Greece", "eu"], ["Grenada", "g"], ["Guadeloupe", "g"], ["Guernsey", "eu"], ["Hong Kong", "g"], ["Hungary", "eu"], ["Iceland", "g"], ["India", "g"], ["Indonesia", "g"], ["Iraq", "g"], ["Ireland", "eu"], ["Isle of Man", "eu"], ["Israel", "eu"], ["Italy", "eu"], ["Jamaica", "g"], ["Japan", "g"], ["Jersey", "eu"], ["Jordan", "g"], ["Kazakhstan", "g"], ["Kenya", "g"], ["Kuwait", "g"], ["Kyrgyzstan", "g"], ["Laos", "g"], ["Latvia", "eu"], ["Liechtenstein", "g"], ["Lithuania", "eu"], ["Luxembourg", "eu"], ["Macao", "g"], ["Madagascar", "g"], ["Malawi", "g"], ["Malaysia", "g"], ["Malta", "eu"], ["Mauritius", "g"], ["Mexico", "g"], ["Moldova", "g"], ["Mongolia", "g"], ["Montenegro", "g"], ["Montserrat", "g"], ["Morocco", "g"], ["Nepal", "g"], ["Netherlands", "eu"], ["Netherlands Antilles", "g"], ["New Zealand", "g"], ["Niger", "g"], ["Nigeria", "g"], ["North Macedonia", "g"], ["Norway", "g"], ["Oman", "g"], ["Pakistan", "g"], ["Panama", "g"], ["Paraguay", "g"], ["Peru", "g"], ["Philippines", "g"], ["Poland", "eu"], ["Portugal", "eu"], ["Qatar", "g"], ["Romania", "eu"], ["Russia", "g"], ["Rwanda", "g"], ["Réunion", "g"], ["Saint Kitts and Nevis", "g"], ["Saint Lucia", "g"], ["Saint Vincent and the Grenadines", "g"], ["Saudi Arabia", "g"], ["Serbia", "g"], ["Singapore", "g"], ["Slovakia", "eu"], ["Slovenia", "eu"], ["South Africa", "g"], ["South Korea", "g"], ["Spain", "eu"], ["Sri Lanka", "g"], ["Sweden", "eu"], ["Switzerland", "g"], ["Taiwan", "g"], ["Tajikistan", "g"], ["Tanzania", "g"], ["Thailand", "eu"], ["Tunisia", "g"], ["Turkey", "eu"], ["Turks and Caicos Islands", "g"], ["Uganda", "g"], ["Ukraine", "g"], ["United Arab Emirates", "g"], ["United Kingdom", "eu"], ["United States", "eu"], ["Uruguay", "g"], ["Uzbekistan", "g"], ["Vietnam", "g"], ["Zambia", "g"]];
+  // Country list: paste Anvil Mobile's 136 countries into this array once supplied.
+  var COUNTRIES = [["Afghanistan", "g"], ["Albania", "g"], ["Algeria", "g"], ["Andorra", "g"], ["Anguilla", "g"], ["Antigua and Barbuda", "g"], ["Argentina", "g"], ["Armenia", "g"], ["Australia", "g"], ["Austria", "eu"], ["Azerbaijan", "g"], ["Bahrain", "g"], ["Bangladesh", "g"], ["Barbados", "g"], ["Belarus", "g"], ["Belgium", "eu"], ["Benin", "g"], ["Bosnia and Herzegovina", "g"], ["Brazil", "g"], ["British Virgin Islands", "g"], ["Bulgaria", "eu"], ["Cambodia", "g"], ["Canada", "g"], ["Cayman Islands", "g"], ["Chad", "g"], ["Chile", "g"], ["China", "g"], ["Colombia", "g"], ["Congo (Democratic Republic)", "g"], ["Congo (Republic)", "g"], ["Costa Rica", "g"], ["Croatia", "eu"], ["Cyprus", "eu"], ["Czech Republic", "eu"], ["Denmark", "eu"], ["Dominica", "g"], ["Egypt", "eu"], ["El Salvador", "g"], ["Estonia", "eu"], ["Faroe Islands", "g"], ["Fiji", "g"], ["Finland", "eu"], ["France", "eu"], ["French Guiana", "g"], ["Gabon", "g"], ["Georgia", "g"], ["Germany", "eu"], ["Ghana", "g"], ["Gibraltar", "g"], ["Greece", "eu"], ["Grenada", "g"], ["Guadeloupe", "g"], ["Hong Kong", "g"], ["Hungary", "eu"], ["Iceland", "g"], ["India", "g"], ["Indonesia", "g"], ["Iraq", "g"], ["Ireland", "eu"], ["Israel", "eu"], ["Italy", "eu"], ["Jamaica", "g"], ["Japan", "g"], ["Jordan", "g"], ["Kazakhstan", "g"], ["Kenya", "g"], ["Kuwait", "g"], ["Kyrgyzstan", "g"], ["Laos", "g"], ["Latvia", "eu"], ["Liechtenstein", "g"], ["Lithuania", "eu"], ["Luxembourg", "eu"], ["Macao", "g"], ["Madagascar", "g"], ["Malawi", "g"], ["Malaysia", "g"], ["Malta", "eu"], ["Mauritius", "g"], ["Mexico", "g"], ["Moldova", "g"], ["Mongolia", "g"], ["Montenegro", "g"], ["Montserrat", "g"], ["Morocco", "g"], ["Nepal", "g"], ["Netherlands", "eu"], ["Netherlands Antilles", "g"], ["New Zealand", "g"], ["Niger", "g"], ["Nigeria", "g"], ["North Macedonia", "g"], ["Norway", "g"], ["Oman", "g"], ["Pakistan", "g"], ["Panama", "g"], ["Paraguay", "g"], ["Peru", "g"], ["Philippines", "g"], ["Poland", "eu"], ["Portugal", "eu"], ["Qatar", "g"], ["Romania", "eu"], ["Russia", "g"], ["Rwanda", "g"], ["Réunion", "g"], ["Saint Kitts and Nevis", "g"], ["Saint Lucia", "g"], ["Saint Vincent and the Grenadines", "g"], ["Saudi Arabia", "g"], ["Serbia", "g"], ["Singapore", "g"], ["Slovakia", "eu"], ["Slovenia", "eu"], ["South Africa", "g"], ["South Korea", "g"], ["Spain", "eu"], ["Sri Lanka", "g"], ["Sweden", "eu"], ["Switzerland", "g"], ["Taiwan", "g"], ["Tajikistan", "g"], ["Tanzania", "g"], ["Thailand", "eu"], ["Tunisia", "g"], ["Turkey", "eu"], ["Turks and Caicos Islands", "g"], ["Uganda", "g"], ["Ukraine", "g"], ["United Arab Emirates", "g"], ["United Kingdom (incl. Guernsey, Jersey, Isle of Man)", "eu"], ["United States", "eu"], ["Uruguay", "g"], ["Uzbekistan", "g"], ["Vietnam", "g"], ["Zambia", "g"]];
   (function(){
     var list=document.getElementById('countryList'), search=document.getElementById('countrySearch'), empty=document.getElementById('countryEmpty');
     function render(q){
       q=(q||'').trim().toLowerCase();
-      if(!COUNTRIES.length){ list.innerHTML=''; empty.innerHTML='<span class="tbc">Full list of 139 countries to be supplied by Anvil Mobile</span>'; return; }
+      if(!COUNTRIES.length){ list.innerHTML=''; empty.innerHTML='<span class="tbc">Full list of 136 countries to be supplied by Anvil Mobile</span>'; return; }
       var hits=COUNTRIES.filter(function(c){return c[0].toLowerCase().indexOf(q)!==-1});
       list.innerHTML=hits.map(function(c){return '<li>'+c[0]+' <span class="zone '+c[1]+'">'+(c[1]=='eu'?'UK + EU + Holiday Hotspots':'Global Traveller')+'</span></li>'}).join('');
       empty.textContent=hits.length?'':'No match — that country may not be covered.';
